@@ -1,1 +1,24 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AM COFFE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <div class="app-container">
+        
+        <h1 class="app-title">AM COFFE</h1>
+        
+        <div class="logo-box">
+            <img src="img.jpg" alt="AM COFFE Logo" class="app-image">
+        </div>
+        
+        <p class="welcome-text">Ku soo dhowaw App-ka AM COFFE!</p>
+        
+    </div>
+
+</body>
+</html>
