@@ -1,1 +1,43 @@
+/* Midabka guud ee asalka app-ka */
+body {
+    background-color: #f5f0eb; /* Midabka caanaha iyo kafeega khafiifka ah */
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
 
+/* Sanduuqa weyn ee app-ka */
+.app-container {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Qurxinta Magaca AM COFFE */
+.app-title {
+    color: #4a2c11; /* Midabka kafeega madow */
+    font-size: 28px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+/* Qaabeynta Sawirka img.jpg */
+.app-image {
+    width: 180px;          /* Ballaca sawirka */
+    height: 180px;         /* Dhererka sawirka */
+    border-radius: 50%;    /* Wuxuu ka dhigayaa sawirka goobo/wareeg */
+    border: 4px solid #6f4e37; /* Xariiq midabka kafeega ah oo ku wareegsan */
+    object-fit: cover;     /* Si sawirku uusan u fidsamin */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.welcome-text {
+    color: #777;
+    margin-top: 15px;
+    font-size: 16px;
+}
